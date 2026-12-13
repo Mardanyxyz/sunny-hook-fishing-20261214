@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUNNY HOOK! Big Fish Bay — a bright fishing game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #075985; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Trebuchet MS", Verdana, sans-serif; }
+  canvas {
+    width: min(100vw, calc(100vh * 1280 / 480));
+    height: auto;
+    display: block;
+    cursor: pointer;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480" aria-label="Sunny Hook fishing game"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
